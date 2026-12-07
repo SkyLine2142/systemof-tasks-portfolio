@@ -1,0 +1,762 @@
+<mxfile host="app.diagrams.net" compressed="false" pages="6">
+  <diagram id="full" name="01 · Карта бэкенда">
+    <mxGraphModel grid="0" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="3017.28" pageHeight="2110" background="#121418" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;fontSize=48;fontStyle=1;fontColor=#eff4fc;" value="SystemOf · карта Go-бэкенда" vertex="1">
+          <mxGeometry height="73.57" width="2847.57" x="43.64" y="55" as="geometry" />
+        </mxCell>
+        <UserObject label="Outbox и шина" link="data:page/id,events" id="open-events">
+          <mxCell parent="1" style="html=1;rounded=1;arcSize=15;fontSize=26;fontFamily=Segoe UI;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="54.395" width="574" x="42" y="143.405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Напоминания" link="data:page/id,reminders" id="open-reminders">
+          <mxCell parent="1" style="html=1;rounded=1;arcSize=15;fontSize=26;fontFamily=Segoe UI;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="54.395" width="574" x="632" y="143.405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="HTTP и WebSocket" link="data:page/id,http" id="open-http">
+          <mxCell parent="1" style="html=1;rounded=1;arcSize=15;fontSize=26;fontFamily=Segoe UI;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="54.395" width="574" x="1222" y="143.405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Модули и данные" link="data:page/id,data" id="open-data">
+          <mxCell parent="1" style="html=1;rounded=1;arcSize=15;fontSize=26;fontFamily=Segoe UI;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="54.395" width="574" x="1812" y="143.405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="Эксплуатация" link="data:page/id,runtime" id="open-runtime">
+          <mxCell parent="1" style="html=1;rounded=1;arcSize=15;fontSize=26;fontFamily=Segoe UI;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="54.395" width="574" x="2402" y="143.405" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="entry" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Входы, транспорт и авторизация&lt;/div&gt;" vertex="1">
+          <mxGeometry height="225" width="2934.85" x="41.215" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="modules" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Прикладные модули&lt;/div&gt;" vertex="1">
+          <mxGeometry height="619.856" width="1379.118" x="41.215" y="505.956" as="geometry" />
+        </mxCell>
+        <mxCell id="events" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Транзакции и шина&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1056.582" width="481.06" x="1489.245" y="505.956" as="geometry" />
+        </mxCell>
+        <mxCell id="subscribers" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Подписчики событий&lt;/div&gt;" vertex="1">
+          <mxGeometry height="1056.582" width="936.848" x="2039.218" y="505.956" as="geometry" />
+        </mxCell>
+        <mxCell id="stores" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Хранилища и доступ к файлам&lt;/div&gt;" vertex="1">
+          <mxGeometry height="375.985" width="1379.118" x="41.215" y="1186.554" as="geometry" />
+        </mxCell>
+        <mxCell id="ops" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Фоновые задачи и эксплуатация&lt;/div&gt;" vertex="1">
+          <mxGeometry height="351" width="1929.09" x="41.215" y="1626.989" as="geometry" />
+        </mxCell>
+        <mxCell id="delivery" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Исходящие уведомления&lt;/div&gt;" vertex="1">
+          <mxGeometry height="394.529" width="936.848" x="2039.218" y="1626.989" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Веб и мобильный&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;HTTP, WebSocket&lt;br&gt;и загрузка файлов&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="332.143" x="52.125" y="301.81" as="geometry" />
+        </mxCell>
+        <mxCell id="caddy" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Caddy&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Прокси API и S3&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116.207" width="386.692" x="521.063" y="299.956" as="geometry" />
+        </mxCell>
+        <mxCell id="api" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;api.NewRouter + auth&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Маршруты, сессии и роли&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116.207" width="528.336" x="1007" y="299.959" as="geometry" />
+        </mxCell>
+        <mxCell id="hub" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#15272c;strokeColor=#3a5e66;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;realtime.Hub&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Чат и доски KB&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116.207" width="350" x="1613.001" y="299.959" as="geometry" />
+        </mxCell>
+        <mxCell id="tgapi" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Telegram Bot API&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Команды и кнопки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116.207" width="361.236" x="2011.337" y="305.519" as="geometry" />
+        </mxCell>
+        <mxCell id="poller" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;telegram.Poller&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Команды → сервисы&lt;br&gt;Кнопки → outbox&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116.21" width="439.27" x="2505.73" y="305.52" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Auth&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Вход и сессии&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="434.997" x="66.671" y="560.351" as="geometry" />
+        </mxCell>
+        <mxCell id="calendar" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Calendar&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Задачи, события, проекты&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="521.063" y="560.351" as="geometry" />
+        </mxCell>
+        <mxCell id="finance" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Finance&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Учёт и импорт выписок&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="975.455" y="560.351" as="geometry" />
+        </mxCell>
+        <mxCell id="household" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Household&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Семья, кухня, умный дом&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="434.997" x="66.671" y="700.212" as="geometry" />
+        </mxCell>
+        <mxCell id="health" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Health&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Лекарства, визиты, анализы&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="521.063" y="700.212" as="geometry" />
+        </mxCell>
+        <mxCell id="fitness" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Fitness&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Тренировки и замеры&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="975.455" y="700.212" as="geometry" />
+        </mxCell>
+        <mxCell id="habits" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Habits&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Привычки и отметки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="434.997" x="66.671" y="840.074" as="geometry" />
+        </mxCell>
+        <mxCell id="kb" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;KB&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Страницы, блоки, связи&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="521.063" y="840.074" as="geometry" />
+        </mxCell>
+        <mxCell id="chat" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Chat&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Диалоги и вложения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="975.455" y="840.074" as="geometry" />
+        </mxCell>
+        <mxCell id="devices" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Devices&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Регистрация устройств&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="434.997" x="66.671" y="979.935" as="geometry" />
+        </mxCell>
+        <mxCell id="weather" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Weather&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Погода и геокодирование&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="521.063" y="979.935" as="geometry" />
+        </mxCell>
+        <mxCell id="shared" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Workspace и поиск&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Доступ, поиск, админка&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112.499" width="416.997" x="975.455" y="979.935" as="geometry" />
+        </mxCell>
+        <mxCell id="emit" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Источники событий&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Изменения данных&lt;br&gt;и кнопки Telegram&lt;/div&gt;" vertex="1">
+          <mxGeometry height="189.311" width="427.724" x="1515.913" y="556.642" as="geometry" />
+        </mxCell>
+        <mxCell id="outbox" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;core.outbox_events&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Событие и данные модуля&lt;br&gt;в одной транзакции&lt;/div&gt;" vertex="1">
+          <mxGeometry height="185.768" width="427.724" x="1515.913" y="805.294" as="geometry" />
+        </mxCell>
+        <mxCell id="relay" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;outbox.Relay&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Публикация событий&lt;br&gt;и повтор при ошибке&lt;/div&gt;" vertex="1">
+          <mxGeometry height="163.35" width="427.724" x="1515.913" y="1046.692" as="geometry" />
+        </mxCell>
+        <mxCell id="bus" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;inmemory.Bus&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Синхронный вызов&lt;br&gt;подписчиков&lt;/div&gt;" vertex="1">
+          <mxGeometry height="143.405" width="427.724" x="1515.913" y="1265.674" as="geometry" />
+        </mxCell>
+        <mxCell id="bus-note" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Возможна повторная&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;обработка события&lt;/div&gt;" vertex="1">
+          <mxGeometry height="84.065" width="427.724" x="1515.913" y="1452.513" as="geometry" />
+        </mxCell>
+        <mxCell id="calnotify" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;calendar/notify&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Планирует и отправляет напоминания календаря&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108.79" width="883.511" x="2065.886" y="561.587" as="geometry" />
+        </mxCell>
+        <mxCell id="healthnotify" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;health/notify&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Напоминает о приёмах лекарств и визитах&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108.79" width="883.511" x="2065.886" y="698.976" as="geometry" />
+        </mxCell>
+        <mxCell id="habitnotify" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;habits/notify&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Пересчитывает и отправляет напоминания&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108.79" width="883.511" x="2065.886" y="836.365" as="geometry" />
+        </mxCell>
+        <mxCell id="habitfitness" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;habits/fitnesslink&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Автоматически отмечает привычки по тренировкам&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108.79" width="883.511" x="2065.886" y="973.754" as="geometry" />
+        </mxCell>
+        <mxCell id="kbentity" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;kb/entitylink&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Очищает связи с удалёнными сущностями&lt;/div&gt;" vertex="1">
+          <mxGeometry height="123.79" width="883.511" x="2065.886" y="1096.142" as="geometry" />
+        </mxCell>
+        <mxCell id="chatpush" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;chat/notify&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Отправляет push офлайн-участникам чата&lt;/div&gt;" vertex="1">
+          <mxGeometry height="108.79" width="883.511" x="2065.886" y="1233.531" as="geometry" />
+        </mxCell>
+        <mxCell id="actions" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#2c2216;strokeColor=#71522c;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;actions.Handler · calendar/commentnotify&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Обрабатывают действия и уведомляют о комментариях&lt;/div&gt;" vertex="1">
+          <mxGeometry height="123.79" width="883.511" x="2065.886" y="1355.92" as="geometry" />
+        </mxCell>
+        <mxCell id="pg" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;PostgreSQL&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Данные модулей и outbox&lt;/div&gt;" vertex="1">
+          <mxGeometry height="153.295" width="434.997" x="66.671" y="1242.185" as="geometry" />
+        </mxCell>
+        <mxCell id="mongo" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;MongoDB&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Блоки и версии KB&lt;/div&gt;" vertex="1">
+          <mxGeometry height="153.295" width="416.997" x="521.063" y="1242.185" as="geometry" />
+        </mxCell>
+        <mxCell id="rustfs" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;RustFS · S3&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Медиа и вложения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="153.295" width="416.997" x="975.455" y="1242.185" as="geometry" />
+        </mxCell>
+        <mxCell id="bytes" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Загрузка файлов&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;API выдаёт подписанный запрос, клиент передаёт файл через Caddy в RustFS&lt;/div&gt;" vertex="1">
+          <mxGeometry height="112" width="1325.781" x="66.671" y="1420" as="geometry" />
+        </mxCell>
+        <mxCell id="job" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;jobs.Registry&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Сверка расписаний,&lt;br&gt;очистка данных&lt;/div&gt;" vertex="1">
+          <mxGeometry height="132.279" width="437.421" x="66.671" y="1812" as="geometry" />
+        </mxCell>
+        <mxCell id="backup" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Резервные копии&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;PostgreSQL, MongoDB и S3&lt;/div&gt;" vertex="1">
+          <mxGeometry height="132.279" width="419.421" x="528.336" y="1812" as="geometry" />
+        </mxCell>
+        <mxCell id="metrics" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Prometheus&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Метрики приложения&lt;/div&gt;" vertex="1">
+          <mxGeometry height="132.279" width="420.633" x="990.001" y="1812" as="geometry" />
+        </mxCell>
+        <mxCell id="trace" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#162620;strokeColor=#395d4e;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;OpenTelemetry → Tempo&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;HTTP-трассы, опционально&lt;/div&gt;" vertex="1">
+          <mxGeometry height="132.279" width="507.546" x="1434.879" y="1812" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatcher" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;notify.Dispatcher.Send&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Выбирает каналы напоминаний и комментариев&lt;/div&gt;" vertex="1">
+          <mxGeometry height="116.207" width="883.511" x="2065.886" y="1685.092" as="geometry" />
+        </mxCell>
+        <mxCell id="telegram-send" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Telegram Notifier&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Сообщения и кнопки&lt;/div&gt;" vertex="1">
+          <mxGeometry height="114.971" width="436.209" x="2065.886" y="1873.168" as="geometry" />
+        </mxCell>
+        <mxCell id="fcm" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;FCM sender&lt;/div&gt;&lt;div style=&quot;font-size:25px;line-height:27px;margin-top:8px;color:#c5d2e3&quot;&gt;Push на устройства&lt;/div&gt;" vertex="1">
+          <mxGeometry height="114.971" width="418.209" x="2531.188" y="1873.168" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;" value="&lt;div style=&quot;font-size:27px;font-weight:bold;color:#eff4fc;line-height:1.12&quot;&gt;Синий — HTTP и вызовы Go   ·   Янтарный — события   ·   Бирюзовый — WebSocket   ·   Зелёный — данные&lt;/div&gt;" vertex="1">
+          <mxGeometry height="52" width="2934.85" x="41.215" y="2038" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="caddy" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="caddy" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="api" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="api" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#8ed9e4;fontColor=#8ed9e4;fontSize=21;labelBackgroundColor=#121418;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="hub" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="tgapi" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="poller" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="api" style="edgeStyle=segmentEdgeStyle;rounded=0;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.72;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;exitPerimeter=0;entryPerimeter=0;" target="modules" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1280.838" y="466" />
+              <mxPoint x="1034.18" y="466" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="modules" style="edgeStyle=segmentEdgeStyle;rounded=0;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;fontColor=#e7b671;fontSize=21;labelBackgroundColor=#121418;exitX=1;exitY=0.5;entryX=0;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;exitPerimeter=0;entryPerimeter=0;" target="emit" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1460" y="815.884" />
+              <mxPoint x="1460" y="651.2975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-7" edge="1" parent="1" source="poller" style="edgeStyle=segmentEdgeStyle;rounded=0;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;fontColor=#e7b671;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=1;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;exitPerimeter=0;entryPerimeter=0;" target="emit" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2725.365" y="483" />
+              <mxPoint x="1992" y="483" />
+              <mxPoint x="1992" y="651.2975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-8" edge="1" parent="1" source="emit" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;fontColor=#e7b671;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="outbox" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" edge="1" parent="1" source="outbox" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;fontColor=#e7b671;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="relay" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10" edge="1" parent="1" source="relay" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;fontColor=#e7b671;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="bus" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-11" edge="1" parent="1" source="bus" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;fontColor=#e7b671;fontSize=21;labelBackgroundColor=#121418;exitX=1;exitY=.23;entryX=0;entryY=0.5;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2010.125" y="1299.053" />
+              <mxPoint x="2010.125" y="953.809" />
+            </Array>
+            <mxPoint x="2039.218" y="953.809" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-12" edge="1" parent="1" source="modules" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#8bd0af;fontColor=#8bd0af;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="stores" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-13" edge="1" parent="1" source="subscribers" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;" target="dispatcher" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-14" edge="1" parent="1" source="dispatcher" style="edgeStyle=segmentEdgeStyle;rounded=0;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=0.2468611030309752;exitY=1;entryX=.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;exitPerimeter=0;entryPerimeter=0;" target="telegram-send" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-15" edge="1" parent="1" source="dispatcher" style="edgeStyle=segmentEdgeStyle;rounded=0;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=0.763325527356196;exitY=1;entryX=.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;exitPerimeter=0;entryPerimeter=0;" target="fcm" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-chat-fcm" edge="1" parent="1" source="chatpush" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#e7b671;exitX=1;exitY=0.5;entryX=1;entryY=0.5;fontColor=#e7b671;endSize=10;fontSize=21;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;labelBackgroundColor=#121418;" target="fcm" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2997.885" y="1287.926" />
+              <mxPoint x="2997.885" y="1930.035" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="startup" parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=8;align=left;verticalAlign=top;spacing=0;spacingLeft=17;spacingTop=12;fillColor=#182332;strokeColor=#385674;" value="&lt;div style=&quot;font-size:30px;font-weight:bold;color:#eff4fc&quot;&gt;cmd/systemof&lt;/div&gt;&lt;div style=&quot;font-size:25px;color:#c5d2e3&quot;&gt;Запуск Go-процесса&lt;/div&gt;" vertex="1">
+          <mxGeometry height="89" width="437.421" x="66.671" y="1685.092" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-startup-jobs" edge="1" parent="1" source="startup" style="edgeStyle=segmentEdgeStyle;rounded=0;arcSize=8;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#9ac7ff;fontColor=#9ac7ff;fontSize=21;labelBackgroundColor=#121418;exitX=0.5;exitY=1;entryX=0.5;entryY=0;endSize=10;fontStyle=1;fontFamily=Segoe UI;jumpStyle=arc;jumpSize=8;exitPerimeter=0;entryPerimeter=0;" target="job">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="routes-label" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;fontSize=23;fontColor=#9ac7ff;" value="Вызовы модулей" vertex="1">
+          <mxGeometry height="24" width="190" x="1070" y="433" as="geometry" />
+        </mxCell>
+        <mxCell id="data-label" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;fontSize=23;fontColor=#8bd0af;" value="Чтение и запись данных" vertex="1">
+          <mxGeometry height="24" width="310" x="760" y="1140" as="geometry" />
+        </mxCell>
+        <mxCell id="poller-label" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;fontSize=23;fontColor=#e7b671;" value="События кнопок" vertex="1">
+          <mxGeometry height="24" width="300" x="2225" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="dispatch-label" parent="1" style="text;html=0;align=left;verticalAlign=middle;spacing=0;fontFamily=Segoe UI;fontSize=23;fontColor=#9ac7ff;" value="Напоминания и комментарии" vertex="1">
+          <mxGeometry height="24" width="400" x="2537" y="1582" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="events" name="02 · Outbox и шина">
+    <mxGraphModel dx="1600" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2143.52" pageHeight="770" math="0" shadow="0" background="#121418">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;div style=&quot;font-size:38px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Транзакции, outbox и шина&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#c5d2e3;line-height:1.22;margin-top:8px;&quot;&gt;PostgreSQL сохраняет события. Шина вызывает подписчиков текущего Go-процесса.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="41.215" y="39.56" width="1949.568" height="111.263" as="geometry" />
+        </mxCell>
+        <UserObject id="back-to-full" label="← Полная схема" link="data:page/id,full">
+          <mxCell style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=15;fontSize=20;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1" parent="1">
+            <mxGeometry x="1713.189" y="48.214" width="242.44" height="34.615" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="page-number" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;02 / 06&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="2000.48" y="55.631" width="115.159" height="29.67" as="geometry" />
+        </mxCell>
+        <mxCell id="write" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Предметная операция&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Запись данных и outbox.Append используют один pgx.Tx.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/outbox/relay.go:32&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="217.745" width="312.748" height="135.988" as="geometry" />
+        </mxCell>
+        <mxCell id="enqueue" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Кнопки Telegram&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;outbox.Enqueue записывает самостоятельное событие.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/notify/telegram/poller.go:416&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="426.836" width="312.748" height="131.043" as="geometry" />
+        </mxCell>
+        <mxCell id="table" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;core.outbox_events&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Событие, топик, ID агрегата и JSON. Строка доступна после COMMIT.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/outbox/relay.go:41&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="448.602" y="217.745" width="329.718" height="135.988" as="geometry" />
+        </mxCell>
+        <mxCell id="relay" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Relay.claim → deliver&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Готовность по retry_at или created_at, затем id. Аренда 2 мин.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/outbox/relay.go:147&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="870.535" y="217.745" width="329.718" height="135.988" as="geometry" />
+        </mxCell>
+        <mxCell id="bus" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;inmemory.Bus.Publish&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Подписчики вызываются последовательно. Ошибки объединяются.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/bus/inmemory/inmemory.go:42&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1292.468" y="217.745" width="329.718" height="135.988" as="geometry" />
+        </mxCell>
+        <mxCell id="result" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Relay.finish&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Успех → dispatched_at. Ошибка → retry_at и last_error.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/outbox/relay.go:192&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1714.401" y="217.745" width="385.48" height="135.988" as="geometry" />
+        </mxCell>
+        <mxCell id="retry" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Повтор публикации&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Тот же Event.ID. Окно публикации 90 с, задержка повтора 5 с–10 мин.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/outbox/relay.go:52&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="870.535" y="426.836" width="329.718" height="131.043" as="geometry" />
+        </mxCell>
+        <mxCell id="sem" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Повторная обработка&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;При ошибке следующая попытка снова вызывает всех подписчиков темы.&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1714.401" y="426.836" width="385.48" height="131.043" as="geometry" />
+        </mxCell>
+        <mxCell id="note-5" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Что означает успех&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Relay подтверждает вызов подписчиков. Статус доставки по сети записывает соответствующий обработчик. При повторе возможен повтор уже выполненного побочного действия.&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="620" width="2056.242" height="106.317" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="COMMIT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="write" target="table">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="INSERT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="enqueue" target="table">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="373.358" y="492.358" />
+              <mxPoint x="373.358" y="379.694" />
+              <mxPoint x="613.461" y="379.694" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-3" value="claim" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="table" target="relay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="Publish" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="relay" target="bus">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="результат" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="bus" target="result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="ошибка" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="result" target="retry">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1907.141" y="377.221" />
+              <mxPoint x="1271.861" y="377.221" />
+              <mxPoint x="1271.861" y="492.358" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-7" value="снова" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="retry" target="relay">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="reminders" name="03 · Напоминания">
+    <mxGraphModel dx="1600" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2039.52" pageHeight="1246.8" math="0" shadow="0" background="#121418">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;div style=&quot;font-size:38px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Напоминания · календарь, здоровье, привычки&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#c5d2e3;line-height:1.22;margin-top:8px;&quot;&gt;У каждого модуля своё расписание. Общий notify.Dispatcher выбирает каналы каждого адресата.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="41.215" y="39.56" width="1845.568" height="111.263" as="geometry" />
+        </mxCell>
+        <UserObject id="back-to-full" label="← Полная схема" link="data:page/id,full">
+          <mxCell style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=15;fontSize=20;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1" parent="1">
+            <mxGeometry x="1589.189" y="48.214" width="262.44" height="34.615" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="page-number" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;03 / 06&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1896.48" y="55.631" width="115.159" height="29.67" as="geometry" />
+        </mxCell>
+        <mxCell id="c" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Календарь&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="40.003" y="218.981" width="1475.85" height="203.981" as="geometry" />
+        </mxCell>
+        <mxCell id="h" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Здоровье&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="40.003" y="463.924" width="1475.85" height="203.981" as="geometry" />
+        </mxCell>
+        <mxCell id="a" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Привычки&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="40.003" y="708.866" width="1475.85" height="203.981" as="geometry" />
+        </mxCell>
+        <mxCell id="send" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Каналы доставки&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1578.279" y="218.981" width="417.602" height="693.866" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;tasks.PatchTask&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Сохраняет изменение и items.changed.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/calendar/internal/tasks/tasks.go&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="63.034" y="270.904" width="317.596" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;notify.Scheduler&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Пересчитывает календарные доставки. Пишет deliveries.scheduled.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/calendar/notify/scheduler.go:42&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="428.511" y="270.904" width="318.809" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;notify.Worker + delayqueue&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;На fire_at сверяет актуальность и пишет deliveries.due.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/calendar/notify/queue.go:89&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="793.988" y="270.904" width="318.809" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;notify.DueHandler&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Проверяет состояние, вхождение и адресатов. Фиксирует результат.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/calendar/notify/deliverydue.go:37&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1159.465" y="270.904" width="333.355" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="h1" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;schedule.Expander&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Сохранение расписания или регламент раз в 15 мин.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/background.go:123&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="63.034" y="515.846" width="317.596" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="h2" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;health.deliveries&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;План доз, визитов и оповещений. health.deliveries.scheduled.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/health/schedule/schedule.go&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="428.511" y="515.846" width="318.809" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="h3" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;health/notify.Worker&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Таймер. Пишет health.deliveries.due с dispatch_id.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/health/notify/dispatch.go:20&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="793.988" y="515.846" width="318.809" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="h4" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;health/notify · отправка&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Сверка намерения. Формирование сообщения и статус.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/health/notify/dispatch.go:41&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1159.465" y="515.846" width="333.355" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;tracking и настройки&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Изменения привычек, записей, настроек и Telegram snooze.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/habits/notify/worker.go:51&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="63.034" y="760.789" width="317.596" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;habits.deliveries&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;План на сегодня и завтра. Сверка на старте и каждые 10 мин.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/habits/notify/worker.go:89&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="428.511" y="760.789" width="318.809" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;habits/notify.Worker&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Новый план попадает в локальный таймер. По сроку пишет habits.deliveries.due.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/habits/notify/dispatch.go:23&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="793.988" y="760.789" width="318.809" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;habits/notify · отправка&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Проверка отправки и статус. Повторы через delivery_requeued.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/habits/notify/dispatch.go:113&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1159.465" y="760.789" width="333.355" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="d" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;notify.Dispatcher.Send&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Telegram при доступном канале. FCM при включённом push у пользователя.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/notify/dispatch.go:51&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1602.523" y="515.846" width="366.689" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="tg" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Telegram&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Bot API&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1602.523" y="724.938" width="163.647" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="fcm" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;FCM&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Push API&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1804.353" y="724.938" width="164.859" height="132.279" as="geometry" />
+        </mxCell>
+        <mxCell id="note-1" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Таймеры и актуальность&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;При старте расписание восстанавливается из PostgreSQL. При наступлении срока воркер в одной транзакции фиксирует &lt;b&gt;dispatch_id&lt;/b&gt; и событие outbox. Подписчик проверяет, актуально ли намерение отправить. Янтарные стрелки обозначают передачу топиков.&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="41.215" y="979.77" width="934.604" height="159.476" as="geometry" />
+        </mxCell>
+        <mxCell id="note-2" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Исходы и повторы&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;При ошибке и нуле отправок допускается до пяти повторов через 1, 2, 3, 5 и 15 мин. Возможны &lt;b&gt;sent&lt;/b&gt;, &lt;b&gt;no_channels&lt;/b&gt;, &lt;b&gt;failed&lt;/b&gt;, пропуск или отмена. Если канал принял сообщение и процесс упал до фиксации результата, повтор может доставить дубль.  internal/notify/retry.go&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1001.275" y="979.77" width="994.606" height="159.476" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="c1" target="c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="c2" target="c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="c3" target="c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="h1" target="h2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="h2" target="h3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="h3" target="h4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="a3" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-10" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=.22;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="c4" target="d">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1529.186" y="337.043" />
+              <mxPoint x="1529.186" y="544.948" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="h4" target="d">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=.78;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="a4" target="d">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1529.186" y="826.928" />
+              <mxPoint x="1529.186" y="619.024" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=.24;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="d" target="tg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-14" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=.76;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="d" target="fcm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="http" name="04 · HTTP и WebSocket">
+    <mxGraphModel dx="2592" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2034.52" pageHeight="1261.8" background="#121418" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:38px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;HTTP, доступ и WebSocket&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#c5d2e3;line-height:1.22;margin-top:8px;&quot;&gt;REST сохраняет изменения. realtime.Hub доставляет live-обновления клиентам текущего Go-процесса.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="111.263" width="1840.568" x="41.215" y="39.56" as="geometry" />
+        </mxCell>
+        <UserObject label="← Полная схема" link="data:page/id,full" id="back-to-full">
+          <mxCell parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=15;fontSize=20;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="34.615" width="242.44" x="1604.189" y="48.214" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="page-number" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;04 / 06&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29.67" width="115.159" x="1891.48" y="55.631" as="geometry" />
+        </mxCell>
+        <mxCell id="r" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Входящий HTTP&lt;/div&gt;" vertex="1">
+          <mxGeometry height="238.11" width="1950.88" x="40" y="181.89" as="geometry" />
+        </mxCell>
+        <mxCell id="c" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Переписка&lt;/div&gt;" vertex="1">
+          <mxGeometry height="502.083" width="947.15" x="30.003" y="439.999" as="geometry" />
+        </mxCell>
+        <mxCell id="k" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;База знаний&lt;/div&gt;" vertex="1">
+          <mxGeometry height="502.083" width="948.362" x="1032.519" y="439.999" as="geometry" />
+        </mxCell>
+        <mxCell id="client" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size: 18px; font-weight: bold; color: rgb(239, 244, 252); line-height: 1.16;&quot;&gt;Веб / мобильный клиент&lt;/div&gt;&lt;div style=&quot;font-size: 16px; color: rgb(197, 210, 227); line-height: 1.22; margin-top: 5px;&quot;&gt;HTTP через Caddy&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139.696" width="306.687" x="66.671" y="242.47" as="geometry" />
+        </mxCell>
+        <mxCell id="router" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;api.NewRouter → newRootMux&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Общие middleware, maintenance и ограничение тела. /healthz выделен отдельно.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/api/router.go:125&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139.696" width="410.936" x="444.482" y="242.47" as="geometry" />
+        </mxCell>
+        <mxCell id="auth" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;withAuth / withWidgetAuth&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Bearer или cookie. Обычный API требует полной сессии, виджет принимает ограниченную.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/api/middleware.go:24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139.696" width="421.45" x="939.877" y="242.47" as="geometry" />
+        </mxCell>
+        <mxCell id="handlers" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;httpapi модулей&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Передают userID сервисам. Права на запись проверяются в прикладном коде.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/api/router.go:80&lt;/div&gt;" vertex="1">
+          <mxGeometry height="139.696" width="514.79" x="1446.998" y="242.47" as="geometry" />
+        </mxCell>
+        <mxCell id="chat" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;chatAPI.sendMessage&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;REST → messages.Send. Проверяет участие пользователя.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/chat/httpapi/handlers.go:279&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138.46" width="408.116" x="56.67100000000001" y="491.92099999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="chatdb" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;chat.messages + outbox&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Тело шифруется secretbox. Сообщение и chat.message_sent сохраняются вместе.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/chat/messages/messages.go:313&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138.46" width="429.936" x="515.7" y="491.92099999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="chatws" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#15272c;strokeColor=#3a5e66;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Hub.Publish → /api/chat/ws&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;HTTP-обработчик публикует событие после коммита. Hub также доставляет правки, реакции и прочтение.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/chat/httpapi/websocket.go:57&lt;/div&gt;" vertex="1">
+          <mxGeometry height="168.13" width="408.116" x="56.67100000000001" y="722.029" as="geometry" />
+        </mxCell>
+        <mxCell id="chatpush" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#2c2216;strokeColor=#71522c;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;chat/notify → FCM&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Relay вызывает подписчика. Push для подходящих офлайн-получателей при доступном FCM.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/chat/notify/worker.go:80&lt;/div&gt;" vertex="1">
+          <mxGeometry height="168.13" width="429.936" x="515.7" y="722.029" as="geometry" />
+        </mxCell>
+        <mxCell id="kb" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;KB REST → pages.SyncBlocks&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Версии блоков проверяются при записи. Результат сохранения HTTP передаёт комнате.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/kb/pages/blocks.go:141&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138.46" width="411.753" x="1060.399" y="491.92099999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="kbdata" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;MongoDB и PostgreSQL&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Mongo хранит блоки и dirty. PostgreSQL хранит связи, поиск и ссылки на медиа.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/kb/pages/blocks.go:324&lt;/div&gt;" vertex="1">
+          <mxGeometry height="138.46" width="410.936" x="1540.852" y="491.92099999999994" as="geometry" />
+        </mxCell>
+        <mxCell id="kbws" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#15272c;strokeColor=#3a5e66;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;boardWS → Hub.Room&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Комната передаёт присутствие и временные правки. После сохранения соседи получают метаданные и читают блоки по REST.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/kb/httpapi/board_websocket.go:169&lt;/div&gt;" vertex="1">
+          <mxGeometry height="168.13" width="411.753" x="1060.399" y="722.029" as="geometry" />
+        </mxCell>
+        <mxCell id="dirty" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;jobs → pages.ReconcileDirty&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Подбирает версии, для которых производные в PostgreSQL ещё нужно пересчитать.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/kb/pages/blocks.go:447&lt;/div&gt;" vertex="1">
+          <mxGeometry height="168.13" width="410.936" x="1540.852" y="722.029" as="geometry" />
+        </mxCell>
+        <mxCell id="note-2" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Два пути доставки&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;WebSocket Hub маршрутизирует кадры клиентским сокетам. Outbox и inmemory.Bus запускают обработчики доменных событий. Чат одновременно использует оба пути, а сообщения комнаты KB передаются через Hub.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="97.664" width="1949.666" x="31.215000000000003" y="995.4050000000001" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="client" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="router" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="router" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="auth" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="handlers" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="chat" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="chatdb" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="chat" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8ed9e4;strokeColor=#8ed9e4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="chatws" value="после COMMIT">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="chatdb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#e7b671;strokeColor=#e7b671;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="chatpush" value="через outbox и шину">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" edge="1" parent="1" source="kb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="kbdata" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" edge="1" parent="1" source="kb" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8ed9e4;strokeColor=#8ed9e4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="kbws" value="сигнал о сохранении">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-9" edge="1" parent="1" source="dirty" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="kbdata" value="сверка">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="data" name="05 · Модули и данные">
+    <mxGraphModel dx="1600" dy="960" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1987.52" pageHeight="1261.8" math="0" shadow="0" background="#121418">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" value="&lt;div style=&quot;font-size:38px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Владельцы данных и внешние адаптеры&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#c5d2e3;line-height:1.22;margin-top:8px;&quot;&gt;Предметные схемы PostgreSQL, хранилища и пути записи из текущей рабочей копии.&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="41.215" y="39.56" width="1793.568" height="111.263" as="geometry" />
+        </mxCell>
+        <UserObject id="back-to-full" label="← Полная схема" link="data:page/id,full">
+          <mxCell style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=15;fontSize=20;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1" parent="1">
+            <mxGeometry x="1557.189" y="48.214" width="242.44" height="34.615" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="page-number" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;05 / 06&lt;/div&gt;" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" vertex="1" parent="1">
+          <mxGeometry x="1844.48" y="55.631" width="115.159" height="29.67" as="geometry" />
+        </mxCell>
+        <mxCell id="core" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;core · Auth, Devices и Household&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Сессии, настройки и устройства. Домохозяйства и их участники. Outbox, аудит и флаги.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;db/migrations/0009_auth.sql:13 · internal/devices/service&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="211.564" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="calendar" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;calendar · Calendar и Workspace&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Задачи, события, проекты, комментарии и доставки. Воркспейсы записывает app/workspace.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/calendar/service · internal/app/workspace/workspace.go:55&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="526.336" y="211.564" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="household" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;household · Household&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Кухня и умный дом. Для доступа к общим воркспейсам используются участники из core.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/household/service · internal/household/members&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1009.033" y="211.564" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="finance" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;finance · Finance&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Книги, счета, категории, бюджеты и транзакции. Импорт Тинькофф пишет через сервис финансов.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/finance/service · internal/finance/tinkoffimport&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1491.73" y="211.564" width="452.151" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="habits" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;habits · Habits&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Привычки, отметки, аналитика и расписание напоминаний.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/habits/tracking · internal/habits/notify&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="412.001" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="health" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;health · Health&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Лекарства, визиты, анализы, дозы и доставки. Импорт лабораторных PDF.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/health/service · internal/health/labimport&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="526.336" y="412.001" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="fitness" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;fitness · Fitness&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Тренировки, упражнения, программы, замеры и импорт Samsung Health.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/fitness/service · internal/fitness/samsungimport&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1009.033" y="412.001" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="kb" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;kb · KB&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Метаданные страниц, производные связи и ссылки на медиа. Содержимое блоков в MongoDB.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/kb/pages · internal/kb/mongostore&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1491.73" y="412.001" width="452.151" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="chat" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;chat · Chat&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Диалоги, шифротекст сообщений, приглашения и метаданные вложений.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/chat/service · internal/chat/messages&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="612.439" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="mongo" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;MongoDB · KB&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Коллекция kb_blocks. Версии и dirty-маркеры для согласования с PostgreSQL.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/kb/mongostore/store.go&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="526.336" y="612.439" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;RustFS · S3&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Публичный и приватный бакеты. Календарь, чат и KB используют приватные ссылки.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/storage/minio.go · internal/storage/private.go&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1009.033" y="612.439" width="406.087" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="weather" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Weather · внешние API&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Open-Meteo и Nominatim через локальные кэши Go-процесса.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/weather/weather.go:119&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1491.73" y="612.439" width="452.151" height="157.004" as="geometry" />
+        </mxCell>
+        <mxCell id="upload" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Загрузка файлов&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;API выдаёт подписанный запрос. Клиент передаёт байты через Caddy напрямую в S3.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/api/uploads/handlers.go:51 · deploy/caddy/Caddyfile.prod:66&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="877.161" width="406.087" height="169.366" as="geometry" />
+        </mxCell>
+        <mxCell id="workspace" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Доступ и поиск&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Workspace проверяет личный или общий доступ. Поиск вызывает поиски модулей параллельно.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/app/workspace/workspace.go · internal/api/search/handlers.go:103&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="526.336" y="877.161" width="406.087" height="169.366" as="geometry" />
+        </mxCell>
+        <mxCell id="backup" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Админка и CLI бэкапов&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Архив содержит дамп PostgreSQL, доступный дамп Mongo и объекты S3. Restore через HTTP включает maintenance.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/backup/create.go:81 · internal/api/admin/backups.go:157&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1009.033" y="877.161" width="406.087" height="169.366" as="geometry" />
+        </mxCell>
+        <mxCell id="receipt" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Кухня · распознавание чека&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;При наличии настройки адаптер передаёт изображение выбранному AI-провайдеру.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;internal/household/receiptscan/receiptscan.go:40&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="1491.73" y="877.161" width="452.151" height="169.366" as="geometry" />
+        </mxCell>
+        <mxCell id="note-1" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Один PostgreSQL, несколько схем&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Права и владельцы определяются прикладными сервисами. Прикладные операции могут координировать несколько схем. MongoDB и S3 подключаются отдельными адаптерами.  db/migrations · cmd/systemof/server.go:94&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" vertex="1" parent="1">
+          <mxGeometry x="43.639" y="1099.851" width="1900.242" height="102.609" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" value="подписанный PUT" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" edge="1" parent="1" source="upload" target="s3">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="473.97" y="961.226" />
+              <mxPoint x="473.97" y="815.184" />
+              <mxPoint x="1211.471" y="815.184" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="runtime" name="06 · Запуск и эксплуатация">
+    <mxGraphModel dx="2592" dy="1200" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1993.52" pageHeight="1261.8" background="#121418" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="header" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:38px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Запуск, фоновые задачи и эксплуатация&lt;/div&gt;&lt;div style=&quot;font-size:17px;color:#c5d2e3;line-height:1.22;margin-top:8px;&quot;&gt;Сборка приложения происходит в cmd/systemof. Мониторинг и трассировка подключаются оверлеями Compose.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="111.263" width="1799.568" x="41.215" y="39.56" as="geometry" />
+        </mxCell>
+        <UserObject label="← Полная схема" link="data:page/id,full" id="back-to-full">
+          <mxCell parent="1" style="fontFamily=Segoe UI;html=1;whiteSpace=wrap;rounded=1;arcSize=15;fontSize=20;fontStyle=1;fontColor=#9ac7ff;fillColor=#182332;strokeColor=#385674;" vertex="1">
+            <mxGeometry height="34.615" width="242.44" x="1563.189" y="48.214" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="page-number" parent="1" style="text;html=1;strokeColor=none;fillColor=none;whiteSpace=wrap;align=left;verticalAlign=top;spacing=0;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;06 / 06&lt;/div&gt;" vertex="1">
+          <mxGeometry height="29.67" width="115.159" x="1850.48" y="55.631" as="geometry" />
+        </mxCell>
+        <mxCell id="boot" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Запуск Go-процесса&lt;/div&gt;" vertex="1">
+          <mxGeometry height="394.529" width="1909.878" x="40.003" y="184.366" as="geometry" />
+        </mxCell>
+        <mxCell id="observe" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=18;spacingTop=12;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#c5d2e3;line-height:1.16;&quot;&gt;Наблюдаемость&lt;/div&gt;" vertex="1">
+          <mxGeometry height="398.237" width="1909.878" x="40.003" y="638.4" as="geometry" />
+        </mxCell>
+        <mxCell id="config" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;main.run → config.Load&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Выбирает режим. Миграция, бэкап, восстановление и перенос S3 имеют отдельные команды.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/main.go:44&lt;/div&gt;" vertex="1">
+          <mxGeometry height="143.405" width="326.082" x="65.459" y="246.179" as="geometry" />
+        </mxCell>
+        <mxCell id="deps" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Подключение хранилищ&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;PostgreSQL обязателен. Go допускает деградацию KB без Mongo и вложений без S3.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/main.go:89 · cmd/systemof/server.go:94&lt;/div&gt;" vertex="1">
+          <mxGeometry height="143.405" width="366.084" x="465.302" y="246.179" as="geometry" />
+        </mxCell>
+        <mxCell id="wire" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;runServer&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Создаёт сервисы, шину и Hub. Регистрирует подписки и периодические задачи.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/server.go:52 · cmd/systemof/background.go:67&lt;/div&gt;" vertex="1">
+          <mxGeometry height="143.405" width="393.965" x="908.784" y="246.179" as="geometry" />
+        </mxCell>
+        <mxCell id="serve" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;serverProcess.start → serveHTTP&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Запускает relay, очереди, HTTP и опциональный Telegram poller. Метрики имеют отдельный listener.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/server.go:241 · cmd/systemof/server_process.go:25&lt;/div&gt;" vertex="1">
+          <mxGeometry height="143.405" width="532.156" x="1380.147" y="246.179" as="geometry" />
+        </mxCell>
+        <mxCell id="jobs" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;jobs.Registry&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Сверка доставок, очистка сессий/outbox/аудита, разворачивание расписаний, перерасчёт KB и GC вложений.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/background.go:98&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.152" width="837.447" x="465.302" y="441.671" as="geometry" />
+        </mxCell>
+        <mxCell id="stop" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Остановка&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Сигнал или ошибка ведут к остановке HTTP и ожиданию завершения фоновых задач.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/server_process.go:39&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.152" width="532.156" x="1380.147" y="441.671" as="geometry" />
+        </mxCell>
+        <mxCell id="metrics" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;HTTP, relay, notify и jobs&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Метрики публикуются на app:9091 в конфигурации мониторинга.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;cmd/systemof/metrics_server.go:39&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.153" width="476.212" x="65.459" y="708.866" as="geometry" />
+        </mxCell>
+        <mxCell id="traces" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;HTTP OpenTelemetry&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Экспорт трасс через OTLP/HTTP. Endpoint подставляет tracing.yaml.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;deploy/compose/tracing.yaml:3&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.153" width="476.212" x="65.459" y="879.634" as="geometry" />
+        </mxCell>
+        <mxCell id="prom" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Prometheus&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Scrape /metrics на app:9091.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;deploy/monitoring/prometheus.yml:9&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.153" width="419.238" x="704.105" y="708.866" as="geometry" />
+        </mxCell>
+        <mxCell id="tempo" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#162620;strokeColor=#395d4e;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Tempo&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Хранилище трасс. Включается оверлеем трассировки.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;deploy/compose/tracing.yaml:12&lt;/div&gt;" vertex="1">
+          <mxGeometry height="121.153" width="419.238" x="704.105" y="879.634" as="geometry" />
+        </mxCell>
+        <mxCell id="grafana" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#182332;strokeColor=#385674;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:18px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Grafana&lt;/div&gt;&lt;div style=&quot;font-size:16px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Читает Prometheus и, при включённой трассировке, Tempo.&lt;/div&gt;&lt;div style=&quot;font-size:13px;color:#c5d2e3;line-height:1.22;margin-top:6px;&quot;&gt;deploy/compose/monitoring.yaml:24&lt;/div&gt;" vertex="1">
+          <mxGeometry height="162.114" width="532.156" x="1380.147" y="775.624" as="geometry" />
+        </mxCell>
+        <mxCell id="note-1" parent="1" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;overflow=hidden;align=left;verticalAlign=top;fillColor=#191e25;strokeColor=#2d3846;fontFamily=Segoe UI;spacingLeft=16;spacingRight=16;spacingTop=12;spacingBottom=10;" value="&lt;div style=&quot;font-size:17px;font-weight:bold;color:#eff4fc;line-height:1.16;&quot;&gt;Граница эксплуатации&lt;/div&gt;&lt;div style=&quot;font-size:15px;color:#c5d2e3;line-height:1.22;margin-top:5px;&quot;&gt;Базовый Compose в профиле serve ожидает готовности PostgreSQL, Mongo и RustFS. В Go доступность Mongo и S3 обрабатывается отдельно. Скрипт выкладки добавляет monitoring.yaml по MONITORING_ENABLED или TRACING_ENABLED, а tracing.yaml — по TRACING_ENABLED. Текущее значение этих флагов на VPS не проверено.  deploy/compose/compose.yaml:99 · scripts/deploy/deploy.sh:33&lt;/div&gt;" vertex="1">
+          <mxGeometry height="122.389" width="1907.454" x="42.427" y="1082.544" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-1" edge="1" parent="1" source="config" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="deps" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-2" edge="1" parent="1" source="deps" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="wire" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-3" edge="1" parent="1" source="wire" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="serve" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-4" edge="1" parent="1" source="wire" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="jobs" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-5" edge="1" parent="1" source="serve" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#9ac7ff;strokeColor=#9ac7ff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="stop" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-6" edge="1" parent="1" source="prom" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="metrics" value="pull">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-7" edge="1" parent="1" source="traces" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="tempo" value="OTLP/HTTP">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge-8" edge="1" parent="1" source="grafana" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="prom" value="запросы метрик">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1222.744" y="863.562" />
+              <mxPoint x="1222.744" y="769.442" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge-9" edge="1" parent="1" source="grafana" style="edgeStyle=orthogonalEdgeStyle;rounded=1;arcSize=9;orthogonalLoop=1;jettySize=auto;html=1;fontSize=14;endArrow=block;endFill=1;strokeWidth=3;labelBackgroundColor=#121418;fontColor=#8bd0af;strokeColor=#8bd0af;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;fontFamily=Segoe UI;endSize=10;fontStyle=1;jumpStyle=arc;jumpSize=8;" target="tempo" value="запросы трасс">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1266.383" y="863.562" />
+              <mxPoint x="1266.383" y="940.21" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

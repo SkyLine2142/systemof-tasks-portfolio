@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="1055" viewBox="0 0 3020 2110" role="img" aria-labelledby="title">
+<title id="title">SystemOf · карта Go-бэкенда</title>
+<rect width="3020" height="2110" fill="#121418"/>
+<defs>
+<marker id="blue" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#9ac7ff"/></marker>
+<marker id="amber" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#e7b671"/></marker>
+<marker id="green" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8bd0af"/></marker>
+<marker id="teal" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#8ed9e4"/></marker>
+<marker id="plain" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#e4ecf7"/></marker>
+</defs>
+<text x="43.64" y="111.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="48" fill="#eff4fc" font-weight="700">SystemOf · карта Go-бэкенда</text>
+<rect x="42.0" y="143.405" width="574.0" height="54.395" rx="10" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="329.0" y="179.405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#9ac7ff" font-weight="700">Outbox и шина</text>
+<rect x="632.0" y="143.405" width="574.0" height="54.395" rx="10" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="919.0" y="179.405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#9ac7ff" font-weight="700">Напоминания</text>
+<rect x="1222.0" y="143.405" width="574.0" height="54.395" rx="10" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="1509.0" y="179.405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#9ac7ff" font-weight="700">HTTP и WebSocket</text>
+<rect x="1812.0" y="143.405" width="574.0" height="54.395" rx="10" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2099.0" y="179.405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#9ac7ff" font-weight="700">Модули и данные</text>
+<rect x="2402.0" y="143.405" width="574.0" height="54.395" rx="10" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2689.0" y="179.405" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="26" fill="#9ac7ff" font-weight="700">Эксплуатация</text>
+<rect x="41.215" y="220.0" width="2934.85" height="225.0" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="58.215" y="256.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Входы, транспорт и авторизация</text>
+<rect x="41.215" y="505.956" width="1379.118" height="619.856" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="58.215" y="541.956" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Прикладные модули</text>
+<rect x="1489.245" y="505.956" width="481.06" height="1056.582" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="1506.245" y="541.956" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Транзакции и шина</text>
+<rect x="2039.218" y="505.956" width="936.848" height="1056.582" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="2056.218" y="541.956" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Подписчики событий</text>
+<rect x="41.215" y="1186.554" width="1379.118" height="375.985" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="58.215" y="1222.554" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Хранилища и доступ к файлам</text>
+<rect x="41.215" y="1626.989" width="1929.09" height="351.0" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="58.215" y="1662.989" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Фоновые задачи и эксплуатация</text>
+<rect x="2039.218" y="1626.989" width="936.848" height="394.529" rx="20" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="2056.218" y="1662.989" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Исходящие уведомления</text>
+<polyline points="285.38,1774.09 285.38,1812.00" fill="none" stroke="#9ac7ff" stroke-width="4" marker-end="url(#blue)"/>
+<polyline points="384.27,358.06 521.06,358.06" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="907.75,358.06 1007.00,358.06" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="1535.34,358.06 1613.00,358.06" fill="none" stroke="#8ed9e4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#teal)"/>
+<polyline points="2372.57,363.62 2505.73,363.62" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="1271.17,416.17 1271.17,466.00 1034.18,466.00 1034.18,505.96" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="1420.33,815.88 1460.00,815.88 1460.00,651.30 1515.91,651.30" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<polyline points="2725.36,421.73 2725.36,483.00 1992.00,483.00 1992.00,651.30 1943.64,651.30" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<polyline points="1729.78,745.95 1729.78,805.29" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<polyline points="1729.78,991.06 1729.78,1046.69" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<polyline points="1729.78,1210.04 1729.78,1265.67" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<polyline points="1943.64,1298.66 2010.12,1299.05 2010.12,953.81 2039.22,953.81" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<polyline points="730.77,1125.81 730.77,1186.55" fill="none" stroke="#8bd0af" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#green)"/>
+<polyline points="2507.64,1562.54 2507.64,1685.09" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="2283.99,1801.30 2283.99,1873.17" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="2740.29,1801.30 2740.29,1873.17" fill="none" stroke="#9ac7ff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+<polyline points="2949.40,1287.93 2997.89,1287.93 2997.89,1930.04 2949.40,1930.65" fill="none" stroke="#e7b671" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#amber)"/>
+<rect x="52.125" y="301.81" width="332.143" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="69.125" y="341.81" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Веб и мобильный</text>
+<text x="69.125" y="376.81" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">HTTP, WebSocket</text>
+<text x="69.125" y="403.81" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">и загрузка файлов</text>
+<rect x="521.063" y="299.956" width="386.692" height="116.207" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="538.063" y="339.956" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Caddy</text>
+<text x="538.063" y="374.956" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Прокси API и S3</text>
+<rect x="1007.0" y="299.959" width="528.336" height="116.207" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="1024.000" y="339.959" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">api.NewRouter + auth</text>
+<text x="1024.000" y="374.959" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Маршруты, сессии и роли</text>
+<rect x="1613.001" y="299.959" width="350.0" height="116.207" rx="12" fill="#15272c" stroke="#3a5e66" stroke-width="2"/>
+<text x="1630.001" y="339.959" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">realtime.Hub</text>
+<text x="1630.001" y="374.959" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Чат и доски KB</text>
+<rect x="2011.337" y="305.519" width="361.236" height="116.207" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2028.337" y="345.519" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Telegram Bot API</text>
+<text x="2028.337" y="380.519" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Команды и кнопки</text>
+<rect x="2505.73" y="305.52" width="439.27" height="116.21" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2522.73" y="345.52" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">telegram.Poller</text>
+<text x="2522.73" y="380.52" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Команды → сервисы</text>
+<text x="2522.73" y="407.52" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Кнопки → outbox</text>
+<rect x="66.671" y="560.351" width="434.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="83.671" y="600.351" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Auth</text>
+<text x="83.671" y="635.351" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Вход и сессии</text>
+<rect x="521.063" y="560.351" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="538.063" y="600.351" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Calendar</text>
+<text x="538.063" y="635.351" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Задачи, события, проекты</text>
+<rect x="975.455" y="560.351" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="992.455" y="600.351" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Finance</text>
+<text x="992.455" y="635.351" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Учёт и импорт выписок</text>
+<rect x="66.671" y="700.212" width="434.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="83.671" y="740.212" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Household</text>
+<text x="83.671" y="775.212" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Семья, кухня, умный дом</text>
+<rect x="521.063" y="700.212" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="538.063" y="740.212" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Health</text>
+<text x="538.063" y="775.212" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Лекарства, визиты, анализы</text>
+<rect x="975.455" y="700.212" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="992.455" y="740.212" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Fitness</text>
+<text x="992.455" y="775.212" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Тренировки и замеры</text>
+<rect x="66.671" y="840.074" width="434.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="83.671" y="880.074" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Habits</text>
+<text x="83.671" y="915.074" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Привычки и отметки</text>
+<rect x="521.063" y="840.074" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="538.063" y="880.074" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">KB</text>
+<text x="538.063" y="915.074" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Страницы, блоки, связи</text>
+<rect x="975.455" y="840.074" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="992.455" y="880.074" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Chat</text>
+<text x="992.455" y="915.074" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Диалоги и вложения</text>
+<rect x="66.671" y="979.935" width="434.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="83.671" y="1019.935" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Devices</text>
+<text x="83.671" y="1054.935" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Регистрация устройств</text>
+<rect x="521.063" y="979.935" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="538.063" y="1019.935" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Weather</text>
+<text x="538.063" y="1054.935" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Погода и геокодирование</text>
+<rect x="975.455" y="979.935" width="416.997" height="112.499" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="992.455" y="1019.935" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Workspace и поиск</text>
+<text x="992.455" y="1054.935" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Доступ, поиск, админка</text>
+<rect x="1515.913" y="556.642" width="427.724" height="189.311" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="1532.913" y="596.642" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Источники событий</text>
+<text x="1532.913" y="631.642" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Изменения данных</text>
+<text x="1532.913" y="658.642" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">и кнопки Telegram</text>
+<rect x="1515.913" y="805.294" width="427.724" height="185.768" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="1532.913" y="845.294" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">core.outbox_events</text>
+<text x="1532.913" y="880.294" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Событие и данные модуля</text>
+<text x="1532.913" y="907.294" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">в одной транзакции</text>
+<rect x="1515.913" y="1046.692" width="427.724" height="163.35" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="1532.913" y="1086.692" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">outbox.Relay</text>
+<text x="1532.913" y="1121.692" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Публикация событий</text>
+<text x="1532.913" y="1148.692" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">и повтор при ошибке</text>
+<rect x="1515.913" y="1265.674" width="427.724" height="143.405" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="1532.913" y="1305.674" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">inmemory.Bus</text>
+<text x="1532.913" y="1340.674" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Синхронный вызов</text>
+<text x="1532.913" y="1367.674" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">подписчиков</text>
+<rect x="1515.913" y="1452.513" width="427.724" height="84.065" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="1532.913" y="1492.513" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Возможна повторная</text>
+<text x="1532.913" y="1527.513" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">обработка события</text>
+<rect x="2065.886" y="561.587" width="883.511" height="108.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="601.587" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">calendar/notify</text>
+<text x="2082.886" y="636.587" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Планирует и отправляет напоминания календаря</text>
+<rect x="2065.886" y="698.976" width="883.511" height="108.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="738.976" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">health/notify</text>
+<text x="2082.886" y="773.976" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Напоминает о приёмах лекарств и визитах</text>
+<rect x="2065.886" y="836.365" width="883.511" height="108.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="876.365" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">habits/notify</text>
+<text x="2082.886" y="911.365" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Пересчитывает и отправляет напоминания</text>
+<rect x="2065.886" y="973.754" width="883.511" height="108.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="1013.754" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">habits/fitnesslink</text>
+<text x="2082.886" y="1048.754" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Автоматически отмечает привычки по тренировкам</text>
+<rect x="2065.886" y="1096.142" width="883.511" height="123.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="1136.142" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">kb/entitylink</text>
+<text x="2082.886" y="1171.142" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Очищает связи с удалёнными сущностями</text>
+<rect x="2065.886" y="1233.531" width="883.511" height="108.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="1273.531" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">chat/notify</text>
+<text x="2082.886" y="1308.531" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Отправляет push офлайн-участникам чата</text>
+<rect x="2065.886" y="1355.92" width="883.511" height="123.79" rx="12" fill="#2c2216" stroke="#71522c" stroke-width="2"/>
+<text x="2082.886" y="1395.92" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">actions.Handler · calendar/commentnotify</text>
+<text x="2082.886" y="1430.92" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Обрабатывают действия и уведомляют о комментариях</text>
+<rect x="66.671" y="1242.185" width="434.997" height="153.295" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="83.671" y="1282.185" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">PostgreSQL</text>
+<text x="83.671" y="1317.185" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Данные модулей и outbox</text>
+<rect x="521.063" y="1242.185" width="416.997" height="153.295" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="538.063" y="1282.185" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">MongoDB</text>
+<text x="538.063" y="1317.185" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Блоки и версии KB</text>
+<rect x="975.455" y="1242.185" width="416.997" height="153.295" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="992.455" y="1282.185" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">RustFS · S3</text>
+<text x="992.455" y="1317.185" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Медиа и вложения</text>
+<rect x="66.671" y="1420.0" width="1325.781" height="112.0" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="83.671" y="1460.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Загрузка файлов</text>
+<text x="83.671" y="1495.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">API выдаёт подписанный запрос, клиент передаёт файл через Caddy в RustFS</text>
+<rect x="66.671" y="1812.0" width="437.421" height="132.279" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="83.671" y="1852.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">jobs.Registry</text>
+<text x="83.671" y="1887.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Сверка расписаний,</text>
+<text x="83.671" y="1914.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">очистка данных</text>
+<rect x="528.336" y="1812.0" width="419.421" height="132.279" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="545.336" y="1852.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Резервные копии</text>
+<text x="545.336" y="1887.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">PostgreSQL, MongoDB и S3</text>
+<rect x="990.001" y="1812.0" width="420.633" height="132.279" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="1007.001" y="1852.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Prometheus</text>
+<text x="1007.001" y="1887.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Метрики приложения</text>
+<rect x="1434.879" y="1812.0" width="507.546" height="132.279" rx="12" fill="#162620" stroke="#395d4e" stroke-width="2"/>
+<text x="1451.879" y="1852.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">OpenTelemetry → Tempo</text>
+<text x="1451.879" y="1887.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">HTTP-трассы, опционально</text>
+<rect x="2065.886" y="1685.092" width="883.511" height="116.207" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2082.886" y="1725.092" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">notify.Dispatcher.Send</text>
+<text x="2082.886" y="1760.092" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Выбирает каналы напоминаний и комментариев</text>
+<rect x="2065.886" y="1873.168" width="436.209" height="114.971" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2082.886" y="1913.168" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">Telegram Notifier</text>
+<text x="2082.886" y="1948.168" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Сообщения и кнопки</text>
+<rect x="2531.188" y="1873.168" width="418.209" height="114.971" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="2548.188" y="1913.168" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">FCM sender</text>
+<text x="2548.188" y="1948.168" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3" font-weight="400">Push на устройства</text>
+<rect x="41.215" y="2038.0" width="2934.85" height="52.0" rx="12" fill="#191e25" stroke="#2d3846" stroke-width="2"/>
+<text x="58.215" y="2074.0" text-anchor="start" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#eff4fc" font-weight="700">Синий — HTTP и вызовы Go   ·   Янтарный — события   ·   Бирюзовый — WebSocket   ·   Зелёный — данные</text>
+<rect x="66.671" y="1685.092" width="437.421" height="89" rx="12" fill="#182332" stroke="#385674" stroke-width="2"/>
+<text x="83.671" y="1724.092" font-family="Segoe UI, Arial, sans-serif" font-size="30" fill="#eff4fc" font-weight="700">cmd/systemof</text>
+<text x="83.671" y="1756.092" font-family="Segoe UI, Arial, sans-serif" font-size="25" fill="#c5d2e3">Запуск Go-процесса</text>
+<text x="1070" y="453" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#9ac7ff">Вызовы модулей</text>
+<text x="760" y="1160" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#8bd0af">Чтение и запись данных</text>
+<text x="2225" y="470" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#e7b671">События кнопок</text>
+<text x="2537" y="1602" font-family="Segoe UI, Arial, sans-serif" font-size="23" fill="#9ac7ff">Напоминания и комментарии</text>
+</svg>
